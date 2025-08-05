@@ -1,0 +1,6 @@
+CREATE TABLE `calculator_db`.`history` (
+  `id` INT NOT NULL AUTO_INCREMENT,
+  `expression` VARCHAR(255) NOT NULL,
+  `timestamp` TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  PRIMARY KEY (`id`)
+);
